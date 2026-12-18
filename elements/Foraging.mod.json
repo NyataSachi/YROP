@@ -1,0 +1,16 @@
+{
+  "_fv": 89,
+  "_type": "attribute",
+  "definition": {
+    "name": "Foraging",
+    "minValue": 0.0,
+    "maxValue": 100.0,
+    "defaultValue": 0.0,
+    "sentiment": "POSITIVE",
+    "addToAllEntities": false,
+    "addToPlayers": false,
+    "entities": [
+      "CUSTOM:Ama"
+    ]
+  }
+}

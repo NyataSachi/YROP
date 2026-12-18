@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "your_request_our_problem:very_bad_lands",
+  "features": "your_request_our_problem:tree",
+  "step": "surface_structures"
+}

@@ -1,0 +1,20 @@
+{
+  "item.your_request_our_problem.ama_spawn_egg": "Ama Spawn Egg",
+  "entity.your_request_our_problem.ama": "Ama",
+  "attribute.your_request_our_problem.foraging": "Foraging",
+  "item.your_request_our_problem.tigrt_sapling": "Tigrt Sapling",
+  "biome.your_request_our_problem.very_bad_lands": "Very Bad Lands",
+  "entity.your_request_our_problem.big_worm_head": "Big Worm Head",
+  "item.your_request_our_problem.big_worm_head_spawn_egg": "Big Worm Head Spawn Egg",
+  "entity.your_request_our_problem.big_worm_segment": "Big Worm Segment",
+  "item.your_request_our_problem.big_worm_segment_spawn_egg": "Big Worm Segment Spawn Egg",
+  "gui.your_request_our_problem.ge_ui.button_click": "Click",
+  "gui.your_request_our_problem.ge_ui.label_empty": "Name",
+  "item.your_request_our_problem.shatter_activater": "Shatter Activater",
+  "item.your_request_our_problem.b_block": "B Block",
+  "gui.your_request_our_problem.check.label_if_i_see_this_it_means_game_is_r": "If I see this it means game is running",
+  "entity.your_request_our_problem.circlating_mob": "Circlating Mob",
+  "item.your_request_our_problem.circlating_mob_spawn_egg": "Circlating Mob Spawn Egg",
+  "item.your_request_our_problem.blank_mob_spawn_egg": "Blank Mob Spawn Egg",
+  "entity.your_request_our_problem.blank_mob": "Blank Mob"
+}

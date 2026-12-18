@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "your_request_our_problem:item/big_worm_head_spawn_egg_generated"
+  }
+}

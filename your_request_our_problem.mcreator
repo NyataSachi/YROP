@@ -1,0 +1,871 @@
+{
+  "mod_elements": [
+    {
+      "name": "Ama",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ama",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/entity/AmaEntity.java",
+          "src/main/java/net/mcreator/yourrequestourproblem/client/renderer/AmaRenderer.java",
+          "src/main/resources/assets/your_request_our_problem/items/ama_spawn_egg.json",
+          "src/main/resources/assets/your_request_our_problem/models/item/ama_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "AmaRightclickedOnEntity",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ama_rightclicked_on_entity",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "actionresulttype",
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/AmaRightclickedOnEntityProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Foraging",
+      "type": "attribute",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "foraging",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "AmaForageFind",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ama_forage_find",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/AmaForageFindProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "AmaForage",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ama_forage",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/AmaForageProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "TestItem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "test_item",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/TestItemProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "BlankProc",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blank_proc",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/BlankProcProcedure.java"
+        ]
+      },
+      "path": "~/Blank"
+    },
+    {
+      "name": "TigrtThree",
+      "type": "feature",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "tigrt_three",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/your_request_our_problem/worldgen/configured_feature/tigrt_three.json"
+        ]
+      }
+    },
+    {
+      "name": "TigrtSapling",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tigrt_sapling",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/block/entity/TigrtSaplingBlockEntity.java",
+          "src/main/resources/assets/your_request_our_problem/blockstates/tigrt_sapling.json",
+          "src/main/resources/assets/your_request_our_problem/models/item/tigrt_sapling.json",
+          "src/main/resources/assets/your_request_our_problem/items/tigrt_sapling.json",
+          "src/main/java/net/mcreator/yourrequestourproblem/block/TigrtSaplingBlock.java",
+          "src/main/resources/assets/your_request_our_problem/models/block/tigrt_sapling.json",
+          "src/main/resources/data/your_request_our_problem/loot_table/blocks/tigrt_sapling.json"
+        ]
+      }
+    },
+    {
+      "name": "TigrtSaplingOnBlockRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tigrt_sapling_on_block_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/TigrtSaplingOnBlockRightclickedProcedure.java"
+        ],
+        "return_type": "actionresulttype"
+      }
+    },
+    {
+      "name": "Tree",
+      "type": "feature",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/your_request_our_problem/worldgen/configured_feature/tree.json",
+          "src/main/resources/data/your_request_our_problem/worldgen/placed_feature/tree.json",
+          "src/main/resources/data/your_request_our_problem/neoforge/biome_modifier/tree_biome_modifier.json"
+        ]
+      }
+    },
+    {
+      "name": "VeryBadLands",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "very_bad_lands",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/your_request_our_problem/worldgen/biome/very_bad_lands.json"
+        ]
+      }
+    },
+    {
+      "name": "BigWormHead",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "big_worm_head",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/your_request_our_problem/items/big_worm_head_spawn_egg.json",
+          "src/main/resources/assets/your_request_our_problem/models/item/big_worm_head_spawn_egg.json",
+          "src/main/java/net/mcreator/yourrequestourproblem/entity/BigWormHeadEntity.java",
+          "src/main/java/net/mcreator/yourrequestourproblem/client/renderer/BigWormHeadRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "BigWormSegment",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "big_worm_segment",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/entity/BigWormSegmentEntity.java",
+          "src/main/resources/assets/your_request_our_problem/models/item/big_worm_segment_spawn_egg.json",
+          "src/main/resources/assets/your_request_our_problem/items/big_worm_segment_spawn_egg.json",
+          "src/main/java/net/mcreator/yourrequestourproblem/client/renderer/BigWormSegmentRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "AmaOnInitialEntitySpawn",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ama_on_initial_entity_spawn",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/AmaOnInitialEntitySpawnProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "SpawnWithKeepingItem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spawn_with_keeping_item",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/SpawnWithKeepingItemProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "SetKeepingItems",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "set_keeping_items",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/SetKeepingItemsProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "DupingPreventing",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "duping_preventing",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/DupingPreventingProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "ZZ",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zz",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/ZZProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "GeUI",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "ge_ui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/network/GeUIButtonMessage.java",
+          "src/main/java/net/mcreator/yourrequestourproblem/world/inventory/GeUIMenu.java",
+          "src/main/java/net/mcreator/yourrequestourproblem/client/gui/GeUIScreen.java"
+        ]
+      }
+    },
+    {
+      "name": "Clicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "clicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/ClickedProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Asdasdas",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "asdasdas",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/entity/AsdasdasEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "Shoot",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "shoot",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/ShootProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "AsdasdasWhileProjectileFlyingTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "asdasdas_while_projectile_flying_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/AsdasdasWhileProjectileFlyingTickProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "VeryHardLands",
+      "type": "dimension",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "very_hard_lands",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/your_request_our_problem/timeline/very_hard_lands_effects.json",
+          "src/main/resources/data/your_request_our_problem/dimension_type/very_hard_lands.json",
+          "src/main/resources/data/your_request_our_problem/dimension/very_hard_lands.json"
+        ]
+      }
+    },
+    {
+      "name": "BlankElement",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "blank_element",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/BlankElement.java"
+        ]
+      },
+      "path": "~/Blank"
+    },
+    {
+      "name": "PreventStoringItem",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "prevent_storing_item",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/PreventStoringItem.java"
+        ]
+      }
+    },
+    {
+      "name": "BlockShatter",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "block_shatter",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/BlockShatter.java"
+        ]
+      }
+    },
+    {
+      "name": "ShatterActivater",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "shatter_activater",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/item/ShatterActivaterItem.java",
+          "src/main/resources/assets/your_request_our_problem/models/item/shatter_activater.json",
+          "src/main/resources/assets/your_request_our_problem/items/shatter_activater.json"
+        ]
+      }
+    },
+    {
+      "name": "ShatterActivaterRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "shatter_activater_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/ShatterActivaterRightclickedProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "BlockShatterManager",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "block_shatter_manager",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/BlockShatterManager.java"
+        ]
+      }
+    },
+    {
+      "name": "BBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "b_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/your_request_our_problem/blockstates/b_block.json",
+          "src/main/resources/data/your_request_our_problem/loot_table/blocks/b_block.json",
+          "src/main/resources/assets/your_request_our_problem/items/b_block.json",
+          "src/main/java/net/mcreator/yourrequestourproblem/block/BBlockBlock.java",
+          "src/main/resources/assets/your_request_our_problem/models/item/b_block.json",
+          "src/main/java/net/mcreator/yourrequestourproblem/block/entity/BBlockBlockEntity.java",
+          "src/main/resources/assets/your_request_our_problem/models/block/b_block.json"
+        ]
+      }
+    },
+    {
+      "name": "BBlockRightClicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "b_block_right_clicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/BBlockRightClickedProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "ClientSetup",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "client_setup",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/ClientSetup.java"
+        ]
+      }
+    },
+    {
+      "name": "SomethingSomething",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "something_something",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/client/screens/SomethingSomethingOverlay.java"
+        ]
+      }
+    },
+    {
+      "name": "TestMixy",
+      "type": "mixin",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "test_mixy",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/mixin/TestMixyMixin.java"
+        ]
+      }
+    },
+    {
+      "name": "Check",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "check",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/client/screens/CheckOverlay.java"
+        ]
+      }
+    },
+    {
+      "name": "AAA",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aaa",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/AAAProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "CirclatingMob",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "circlating_mob",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/entity/CirclatingMobEntity.java",
+          "src/main/resources/data/your_request_our_problem/neoforge/biome_modifier/circlating_mob_biome_modifier.json",
+          "src/main/resources/assets/your_request_our_problem/items/circlating_mob_spawn_egg.json",
+          "src/main/resources/assets/your_request_our_problem/models/item/circlating_mob_spawn_egg.json",
+          "src/main/java/net/mcreator/yourrequestourproblem/client/renderer/CirclatingMobRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "BlankMob",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "blank_mob",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/your_request_our_problem/models/item/blank_mob_spawn_egg.json",
+          "src/main/java/net/mcreator/yourrequestourproblem/entity/BlankMobEntity.java",
+          "src/main/resources/data/your_request_our_problem/neoforge/biome_modifier/blank_mob_biome_modifier.json",
+          "src/main/resources/assets/your_request_our_problem/items/blank_mob_spawn_egg.json",
+          "src/main/java/net/mcreator/yourrequestourproblem/client/renderer/BlankMobRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "BlankMobPlaybackCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "blank_mob_playback_condition",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/procedures/BlankMobPlaybackConditionProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "AvatarRenderer",
+      "type": "mixin",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "avatar_renderer",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/mixin/AvatarRendererMixin.java"
+        ]
+      }
+    },
+    {
+      "name": "RenderDD",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "render_dd",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/yourrequestourproblem/RenderDD.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "Freeze",
+      "type": "logic",
+      "scope": "map",
+      "value": "false"
+    },
+    {
+      "name": "FreezeAnim",
+      "type": "number",
+      "scope": "map",
+      "value": "1.0"
+    },
+    {
+      "name": "keepingItems",
+      "type": "itemstack",
+      "scope": "player_persistent",
+      "value": "ItemStack.EMPTY"
+    }
+  ],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:mod:shatter_blocks": [
+      "Blocks.BLACKSTONE",
+      "Blocks.POLISHED_BLACKSTONE",
+      "Blocks.COAL_BLOCK",
+      "Blocks.CONCRETE#15",
+      "Blocks.WOOL#15"
+    ],
+    "BLOCKS:mod:shatter_blocks_skips": [],
+    "BLOCKS:mod:shatter_blocks_surround_whitelist": [
+      "TAG:minecraft:replaceable",
+      "TAG:minecraft:air",
+      "TAG:minecraft:leaves"
+    ],
+    "BLOCKS:minecraft:replaceable": [
+      "~TigrtSapling@CUSTOM:TigrtSapling"
+    ],
+    "BLOCKS:minecraft:overworld_carver_replaceables": [
+      "~VeryHardLands@Blocks.DIRT#0"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.your_request_our_problem.ama_spawn_egg": "Ama Spawn Egg",
+      "entity.your_request_our_problem.ama": "Ama",
+      "attribute.your_request_our_problem.foraging": "Foraging",
+      "item.your_request_our_problem.tigrt_sapling": "Tigrt Sapling",
+      "biome.your_request_our_problem.very_bad_lands": "Very Bad Lands",
+      "entity.your_request_our_problem.big_worm_head": "Big Worm Head",
+      "item.your_request_our_problem.big_worm_head_spawn_egg": "Big Worm Head Spawn Egg",
+      "entity.your_request_our_problem.big_worm_segment": "Big Worm Segment",
+      "item.your_request_our_problem.big_worm_segment_spawn_egg": "Big Worm Segment Spawn Egg",
+      "gui.your_request_our_problem.ge_ui.button_click": "Click",
+      "gui.your_request_our_problem.ge_ui.label_empty": "Name",
+      "item.your_request_our_problem.shatter_activater": "Shatter Activater",
+      "item.your_request_our_problem.b_block": "B Block",
+      "gui.your_request_our_problem.check.label_if_i_see_this_it_means_game_is_r": "If I see this it means game is running",
+      "entity.your_request_our_problem.circlating_mob": "Circlating Mob",
+      "item.your_request_our_problem.circlating_mob_spawn_egg": "Circlating Mob Spawn Egg",
+      "item.your_request_our_problem.blank_mob_spawn_egg": "Blank Mob Spawn Egg",
+      "entity.your_request_our_problem.blank_mob": "Blank Mob"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/yourrequestourproblem/init/YourRequestOurProblemModAttributes.java",
+      "src/main/java/net/mcreator/yourrequestourproblem/mixin/BiomeSourcePresetMixin.java",
+      "src/main/java/net/mcreator/yourrequestourproblem/init/YourRequestOurProblemModBiomes.java",
+      "src/main/java/net/mcreator/yourrequestourproblem/mixin/LevelStorageSourceMixin.java",
+      "src/main/java/net/mcreator/yourrequestourproblem/mixin/NoiseGeneratorSettingsMixin.java",
+      "src/main/java/net/mcreator/yourrequestourproblem/init/YourRequestOurProblemModScreens.java",
+      "src/main/java/net/mcreator/yourrequestourproblem/network/MenuStateUpdateMessage.java",
+      "src/main/java/net/mcreator/yourrequestourproblem/init/YourRequestOurProblemModMenus.java",
+      "src/main/java/net/mcreator/yourrequestourproblem/init/YourRequestOurProblemModBlocks.java",
+      "src/main/java/net/mcreator/yourrequestourproblem/init/YourRequestOurProblemModBlockEntities.java",
+      "src/main/java/net/mcreator/yourrequestourproblem/init/YourRequestOurProblemModItems.java",
+      "src/main/java/net/mcreator/yourrequestourproblem/init/YourRequestOurProblemModEntities.java",
+      "src/main/java/net/mcreator/yourrequestourproblem/init/YourRequestOurProblemModEntityRenderers.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/yourrequestourproblem/YourRequestOurProblemMod.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/java/net/mcreator/yourrequestourproblem/init/YourRequestOurProblemModModels.java",
+      "src/main/java/net/mcreator/yourrequestourproblem/init/YourRequestOurProblemModTabs.java",
+      "src/main/java/net/mcreator/yourrequestourproblem/network/YourRequestOurProblemModVariables.java",
+      "src/main/resources/your_request_our_problem.mixins.json"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Blank",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "your_request_our_problem",
+    "modName": "Your request our problem",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-26.1.2",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.yourrequestourproblem"
+  },
+  "mcreatorVersion": 202600233518
+}

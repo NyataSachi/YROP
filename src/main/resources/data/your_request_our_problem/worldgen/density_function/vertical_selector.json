@@ -1,0 +1,28 @@
+
+{
+  "type": "minecraft:range_choice",
+  "input": {
+    "type": "minecraft:y_clamped_gradient",
+    "from_y": -64,
+    "to_y": 448,
+    "from_value": -64.0,
+    "to_value": 448.0
+  },
+  "min_inclusive": 48.0,
+  "max_exclusive": 64.0,
+  "when_in_range": 1.0,
+  "when_out_of_range": {
+    "type": "minecraft:range_choice",
+    "input": {
+      "type": "minecraft:y_clamped_gradient",
+      "from_y": -64,
+      "to_y": 448,
+      "from_value": -64.0,
+      "to_value": 448.0
+    },
+    "min_inclusive": -64.0,
+    "max_exclusive": 48.0,
+    "when_in_range": "minecraft:overworld/sloped_cheese",
+    "when_out_of_range": "minecraft:end/sloped_cheese"
+  }
+}

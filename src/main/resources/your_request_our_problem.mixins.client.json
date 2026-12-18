@@ -1,0 +1,12 @@
+{
+    "required": true,
+    "package": "net.mcreator.yourrequestourproblem.mixin.client",
+    "compatibilityLevel": "JAVA_25",
+    "verbose": true,
+    "client": [
+        "LevelRendererMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

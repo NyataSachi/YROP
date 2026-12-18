@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "spawners": {
+    "type": "your_request_our_problem:blank_mob",
+    "weight": 20,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

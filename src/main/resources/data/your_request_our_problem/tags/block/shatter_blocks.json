@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:blackstone",
+    "minecraft:black_wool",
+    "minecraft:coal_block",
+    "minecraft:black_concrete",
+    "minecraft:polished_blackstone"
+  ]
+}
