@@ -77,7 +77,7 @@ public class AnAbnormalColoredRenderer<S extends LivingEntityRenderState, M exte
     @SubscribeEvent
     public static void addLayers(EntityRenderersEvent.AddLayers event) {
         for (EntityType<?> entityType : event.getEntityTypes()) {
-            EntityRenderer<?, ?> renderer = event.getRenderer(entityType);
+            EntityRenderer<?, ?> renderer = event.getRenderer(entityType); //You can restrict to only an entity
 
             if (renderer instanceof LivingEntityRenderer<?, ?, ?> livingRenderer) {
             	ModelPart root = event.getContext().bakeLayer(Modelserpent_head.LAYER_LOCATION);
