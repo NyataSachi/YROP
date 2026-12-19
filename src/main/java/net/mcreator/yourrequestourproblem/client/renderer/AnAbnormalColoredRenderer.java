@@ -26,21 +26,40 @@ import net.minecraft.world.entity.EntityType;
 import net.minecraft.client.model.Model;
 import java.util.function.Function;
 
+import net.mcreator.yourrequestourproblem.client.model.Modelserpent_head;
+import net.minecraft.client.model.geom.ModelPart;
+
 @EventBusSubscriber(Dist.CLIENT)
 public class AnAbnormalColoredRenderer<S extends LivingEntityRenderState, M extends EntityModel<S>> extends RenderLayer<S, M> {
 	private final Function<S, Identifier> textureGetter;
+	private final Modelserpent_head model; // Custom Model
 	
      public AnAbnormalColoredRenderer(
             RenderLayerParent<S, M> parent,
-            Function<S, Identifier> textureGetter) {
+            Function<S, Identifier> textureGetter,
+            ModelPart root) {
         super(parent);
         this.textureGetter = textureGetter;
+        this.model = new Modelserpent_head(root);
     }
 
     @Override
     public void submit(PoseStack poseStack, SubmitNodeCollector collector,
                        int lightCoords, S state, float yRot, float xRot) {
-
+        collector.submitModel(
+            model,
+            state,
+            poseStack,
+            RenderTypes.entityCutout(Identifier.parse("your_request_our_problem:textures/entities/serpent_head.png")),
+            lightCoords,
+            0x000A0000,
+            0xffffffff, // Color
+            null,
+            state.outlineColor,
+            null
+        );
+        /*
+        Normal Rendering
         collector.submitModel(
             this.getParentModel(),
             state,
@@ -53,6 +72,7 @@ public class AnAbnormalColoredRenderer<S extends LivingEntityRenderState, M exte
             state.outlineColor,
             null
         );
+        */
     }
     @SubscribeEvent
     public static void addLayers(EntityRenderersEvent.AddLayers event) {
@@ -60,13 +80,14 @@ public class AnAbnormalColoredRenderer<S extends LivingEntityRenderState, M exte
             EntityRenderer<?, ?> renderer = event.getRenderer(entityType);
 
             if (renderer instanceof LivingEntityRenderer<?, ?, ?> livingRenderer) {
-                addLayer(livingRenderer);
+            	ModelPart root = event.getContext().bakeLayer(Modelserpent_head.LAYER_LOCATION);
+                addLayer(livingRenderer, root);
             }
         }
     }
 
     @SuppressWarnings({"rawtypes", "unchecked"})
-    private static void addLayer(LivingEntityRenderer renderer) {
-        renderer.addLayer(new AnAbnormalColoredRenderer<>(renderer, renderer::getTextureLocation));
+    private static void addLayer(LivingEntityRenderer renderer, ModelPart root) {
+        renderer.addLayer(new AnAbnormalColoredRenderer<>(renderer, renderer::getTextureLocation, root));
     }
 }

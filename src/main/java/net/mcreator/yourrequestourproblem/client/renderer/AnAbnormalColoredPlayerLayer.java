@@ -17,9 +17,11 @@ import net.minecraft.client.renderer.entity.player.AvatarRenderer;
 import net.minecraft.world.entity.player.PlayerModelType;
 import net.minecraft.client.renderer.rendertype.RenderTypes;
 
+import net.mcreator.yourrequestourproblem.client.model.Modelbig_worm_head;
+import net.minecraft.client.model.EntityModel;
+
 @EventBusSubscriber(Dist.CLIENT)
 public class AnAbnormalColoredPlayerLayer<S extends AvatarRenderState, M extends PlayerModel> extends RenderLayer<S, M> {
-	
 	public AnAbnormalColoredPlayerLayer(
             RenderLayerParent<S, M> parent) {
         super(parent);
