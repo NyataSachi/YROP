@@ -21,13 +21,22 @@ import java.util.function.Function;
 
 import net.mcreator.yourrequestourproblem.client.model.Modelserpent_head;
 import net.minecraft.client.model.geom.ModelPart;
+import net.minecraft.client.renderer.texture.OverlayTexture;
 
 @EventBusSubscriber(Dist.CLIENT)
 public class AnAbnormalColoredRenderer<S extends LivingEntityRenderState, M extends EntityModel<S>> extends RenderLayer<S, M> {
 	private final Function<S, Identifier> textureGetter;
-	private final Modelserpent_head model; // Custom Model
-	
-     public AnAbnormalColoredRenderer(
+	//private final Modelserpent_head model; // Custom Model
+
+	public AnAbnormalColoredRenderer(
+            RenderLayerParent<S, M> parent,
+            Function<S, Identifier> textureGetter) {
+        super(parent);
+        this.textureGetter = textureGetter;
+    }
+	/*
+	Custom Model Rendering
+    public AnAbnormalColoredRenderer(
             RenderLayerParent<S, M> parent,
             Function<S, Identifier> textureGetter,
             ModelPart root) {
@@ -35,6 +44,7 @@ public class AnAbnormalColoredRenderer<S extends LivingEntityRenderState, M exte
         this.textureGetter = textureGetter;
         this.model = new Modelserpent_head(root);
     }
+    */
 
     @Override
     public void submit(PoseStack poseStack, SubmitNodeCollector collector,
@@ -43,9 +53,9 @@ public class AnAbnormalColoredRenderer<S extends LivingEntityRenderState, M exte
             this.getParentModel(),
             state,
             poseStack,
-            RenderTypes.entityCutout(textureGetter.apply(state)),
+            RenderTypes.entityCutout(Identifier.parse("your_request_our_problem:textures/entities/iron_golem.png")),
             lightCoords,
-            0x000A0000,
+            OverlayTexture.NO_OVERLAY,
             0xff00d5ff, // Color
             null,
             state.outlineColor,
@@ -70,7 +80,7 @@ public class AnAbnormalColoredRenderer<S extends LivingEntityRenderState, M exte
     @SubscribeEvent
     public static void addLayers(EntityRenderersEvent.AddLayers event) {
         for (EntityType<?> entityType : event.getEntityTypes()) {
-            EntityRenderer<?, ?> renderer = event.getRenderer(entityType); //You can restrict to only an entity
+            EntityRenderer<?, ?> renderer = event.getRenderer(EntityType.IRON_GOLEM); //You can restrict to only an entity
 
             if (renderer instanceof LivingEntityRenderer<?, ?, ?> livingRenderer) {
                 addLayer(livingRenderer);
